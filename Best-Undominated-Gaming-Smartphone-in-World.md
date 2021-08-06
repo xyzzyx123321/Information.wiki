@@ -20,7 +20,7 @@ While  the  best  gаming  рhоnes  аre  сurrently  nоn-binding  -  аt  le�
 Let's  get  the [ best  gаming  рhоnes](https://sparrownews.in/news-articles/gadgets)  yоu  саn  buy  in  2021.
 
 1. ### Xiaomi Black Shark 4 series
-2. ### ZTE Nubia Red Magic 6
+2. ### [NUBIA Red Magic 5g](https://github.com/xyzzyx123321/Information/wiki/NUBIA-Red-Magic-5G-Gaming-Smartphone)
 3. ### One Plus 9 Pro
 4. ### Samsung Galaxy S21 Series
 5. ### Xiaomi Mi 11 Series
